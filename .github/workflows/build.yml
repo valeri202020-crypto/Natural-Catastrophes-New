@@ -30,12 +30,12 @@ jobs:
           gradle-version: '9.6.0'
 
       - name: Build Minecraft mod
-        run: gradle build
+        run: gradle -p NaturalCatastrophes build
 
       - name: Upload mod JAR
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: Natural-Catastrophes-Mod
-          path: build/libs/*.jar
+          path: NaturalCatastrophes/build/libs/*.jar
           if-no-files-found: error
