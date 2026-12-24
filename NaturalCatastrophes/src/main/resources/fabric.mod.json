@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "naturalcatastrophes",
+  "version": "${version}",
+  "name": "Natural Catastrophes",
+  "description": "An atmospheric natural-disaster survival mod. First milestone: controlled earthquake events.",
+  "authors": ["Natural Catastrophes Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.naturalcatastrophes.NaturalCatastrophes"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
